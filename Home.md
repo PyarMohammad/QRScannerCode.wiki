@@ -4,7 +4,7 @@ is link ke hisaab se karo :-   https://yarnpkg.com/package/react-native-qrcode-s
 
 1. yarn add react-native-qrcode-scanner
 
-2. <uses-permission android:name="android.permission.VIBRATE"/>
+2. uses-permission android:name="android.permission.VIBRATE"
 
 3. missingDimensionStrategy 'react-native-camera', 'general'
 
