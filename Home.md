@@ -1,4 +1,4 @@
-QRScanner Code:- npx react-native init scanupi --version 0.68.2  (iss version ke liye hain hain)
+QRScanner Code:-     npx react-native init scanupi --version 0.68.2  (iss version ke liye hain hain)
 
 is link ke hisaab se karo :-   https://yarnpkg.com/package/react-native-qrcode-scanner 
 
