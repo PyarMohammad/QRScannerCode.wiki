@@ -8,14 +8,11 @@ is link ke hisaab se karo :-   https://yarnpkg.com/package/react-native-qrcode-s
 
 3. missingDimensionStrategy 'react-native-camera', 'general'
 
-4. npm install react-native-camera --save
-   npx react-native link react-native-camera
+4. npm install react-native-camera --save, npx react-native link react-native-camera
 
-5. npm install react-native-qrcode-scanner --save
-   npx react-native link react-native-qrcode-scanner
+5. npm install react-native-qrcode-scanner --save, npx react-native link react-native-qrcode-scanner
 
-6. npm install react-native-permissions --save
-   npx react-native link react-native-permissions
+6. npm install react-native-permissions --save, npx react-native link react-native-permissions
 
 ab component main copy kar do jis main lagana hain
 
